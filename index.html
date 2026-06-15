@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="sabordaterra.css">
+  <title>Sabor da Terra</title>
+
+</head>
+
+<body>
+
+  <header class="header-principal">
+    <div class="top-header">
+      <div class="logo">
+        <img src="./image/logo_sabor_da_terra.png" alt="Logo Sabor da Terra">
+
+      </div>
+      <div class="texto-logo">
+        <h1>SABOR DA TERRA</h1>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- NAVBAR -->
+  <nav>
+
+    <div class="nav-container">
+
+      <!-- LOCALIZAÇÃO -->
+      <div class="localizacao">
+
+        <img src="./image/localizar.png" alt="Ícone de localizar">
+        <span>Veja se entregamos</span>
+
+
+
+        <input type="text" id="cep" placeholder="Informe seu CEP">
+        <img src="./image/lupa.png" alt="Ícone de lupa" id="lupa">
+
+        <div class="verifica-cep">
+
+          <button onclick="verificarCEP()">Verificar</button>
+
+          <p id="resultado"></p>
+
+        </div>
+
+
+      </div>
+
+      <!-- RESULTADO -->
+      <p id="resultado"></p>
+
+
+
+
+      <!-- BOTÃO CATEGORIAS NOSSO PRODUTOS -->
+
+      <div class="botao-categoria" id="dropdownBtn">
+
+        <div class="barras">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <span class="texto-categoria">Nossos Produtos</span>
+
+        <div class="categorias" id="menuCategorias">
+
+          <a href="sabor da terra2.html">Ver Todos os Produtos</a>
+
+          <a href="sabor da terra2.html?categoria=Orgânicos" data-category="Orgânicos"
+            class="btn-categoria">Orgânicos</a>
+          <a href="sabor da terra2.html?categoria=Artesanais" data-category="Artesanais"
+            class="btn-categoria">Artesanais</a>
+          <a href="sabor da terra2.html?categoria=Hortaliças" data-category="Hortaliças"
+            class="btn-categoria">Hortaliças</a>
+          <a href="sabor da terra2.html?categoria=Originais" data-category="Originais"
+            class="btn-categoria">Originais</a>
+          <a href="sabor da terra2.html?categoria=Queijos" data-category="Queijos" class="btn-categoria">Queijos</a>
+          <a href="sabor da terra2.html?categoria=Carnes e Ovos" data-category="Carnes e Ovos"
+            class="btn-categoria">Carnes e Ovos</a>
+          <a href="sabor da terra2.html?categoria=Geleias" data-category="Geleias" class="btn-categoria">Geleias</a>
+          <a href="sabor da terra2.html?categoria=Frutas" data-category="Frutas" class="btn-categoria">Frutas</a>
+          <a href="sabor da terra2.html?categoria=Verduras" data-category="Verduras" class="btn-categoria">Verduras</a>
+
+        </div>
+      </div>
+
+      <!-- MENU LOGIN -->
+      <div class="menu-nav">
+
+        <a href="login.html" class="login">
+
+          <!-- IMAGEM -->
+          <img src="./image/homem.png" alt="Homem" class="img-login">
+
+          <!-- TEXTO -->
+          <span class="texto-login">Olá, seja bem-vindo! <br>Entre ou cadastre-se</span>
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+  <section class="banner-imagem">
+
+    <img src="./image/imagem fundo.png" alt="Produtos orgânicos" class="img-fundo">
+
+    <div class="conteudo-principal">
+
+      <div class="texto">
+        <h2>Nossa História</h2>
+        <p>A Sabor da Terra é referência na produção de produtos orgânicos...</p>
+      </div>
+
+      <a href="https://youtu.be/NLFra84xTPA?si=_DgLwRF_gvP9XqDR" target="_blank" class="btn btn-claro">Assistir ao
+        Vídeo</a>
+
+    </div>
+
+    <div class="container-saiba-mais">
+      <a href="historia.html" class="btn saiba-mais">Saiba Mais</a>
+    </div>
+
+  </section>
+
+
+
+  <!-- ============== DISK SABOR DA TERRA ====================== -->
+
+  <section class="disk-sabor-da-terra fade-in">
+
+    <div class="bloco-texto1">
+
+      <h2 class="titulo-principal">DISK SABOR DA TERRA</h2>
+
+      <h2 class="subtitulo">SEU PEDIDO NA PALMA DA MÃO!</h2>
+
+      <p>
+        Faça seu pedido de forma rápida e prática pelo nosso<a href="https://wa.me/5599999999999" target="_blank"
+          class="link-whatsapp">
+          WhatsApp</a>ou ligação.
+      </p>
+
+      <p>
+        Escolha seus produtos favoritos e receba tudo fresquinho em casa.
+      </p>
+
+
+    </div>
+
+
+    <img src="./image/imagem sabor da terra.png" alt="Disk Sabor da Terra" class="img-Sabor-da-Terra">
+
+  </section>
+
+  <!-- WHATSAPP FLUTUANTE (FORA DA SECTION) -->
+  <a href="https://wa.me/5599999999999" target="_blank" class="whatsapp-flutuante">
+    <img src="./image/WhatsApp rodape.png" alt="WhatsApp">
+  </a>
+
+
+
+  <!-- ======= PROMOÇÃO ======= -->
+
+
+  <search>
+    <div class="carrossel-master">
+      <div class="col-titulo-fixo">
+        <h1 class="titulo-principal carrossel">Promoção<br>do Mês</h1>
+      </div>
+
+      <div class="carrossel-container">
+        <div class="carrossel-trilho" id="trilho">
+
+          <div class="banner-oferta">
+            <div class="col-texto">
+              <div class="balao-roxo">
+                <span class="tag-oferta">Oferta do Mês</span>
+                <h2 class="nome-produto">Costela de Cordeiro</h2>
+              </div>
+            </div>
+            <div class="col-imagem">
+              <div class="container-foto">
+                <img src="promoao/costela de cordeiro1000.png" alt="Costela de Cordeiro">
+              </div>
+            </div>
+          </div>
+
+          <div class="banner-oferta">
+            <div class="col-texto">
+              <div class="balao-roxo">
+                <span class="tag-oferta">Oferta do Mês</span>
+                <h2 class="nome-produto">Geleia Kiwi</h2>
+              </div>
+            </div>
+            <div class="col-imagem">
+              <div class="container-foto">
+                <img src="promoao/geleia kiwi1000.png" alt="Promoção de Geleia kiwi">
+              </div>
+            </div>
+          </div>
+
+          <div class="banner-oferta">
+            <div class="col-texto">
+              <div class="balao-roxo">
+                <span class="tag-oferta">Oferta do Mês</span>
+                <h2 class="nome-produto">Lambari</h2>
+              </div>
+            </div>
+            <div class="col-imagem">
+              <div class="container-foto">
+                <img src="promoao/lambari1000.png" alt="Promoção de Lambari">
+              </div>
+            </div>
+          </div>
+
+          <div class="banner-oferta">
+            <div class="col-texto">
+              <div class="balao-roxo">
+                <span class="tag-oferta">Oferta do Mês</span>
+                <h2 class="nome-produto">Morango</h2>
+              </div>
+            </div>
+            <div class="col-imagem">
+              <div class="container-foto">
+                <img src="promoao/morango1000.png" alt="Produto de Morango">
+              </div>
+            </div>
+          </div>
+
+          <div class="banner-oferta">
+            <div class="col-texto">
+              <div class="balao-roxo">
+                <span class="tag-oferta">Oferta do Mês</span>
+                <h2 class="nome-produto">Ovo Angola</h2>
+              </div>
+            </div>
+            <div class="col-imagem">
+              <div class="container-foto">
+                <img src="promoao/OVO ANGOLA1000.png" alt="Produto Ovo de Angola">
+              </div>
+            </div>
+          </div>
+
+          <div class="banner-oferta">
+            <div class="col-texto">
+              <div class="balao-roxo">
+                <span class="tag-oferta">Oferta do Mês</span>
+                <h2 class="nome-produto">Pão Australiano</h2>
+              </div>
+            </div>
+            <div class="col-imagem">
+              <div class="container-foto">
+                <img src="promoao/pão australiano1000.png" alt="Produto Pão Australiano">
+              </div>
+            </div>
+          </div>
+
+          <div class="banner-oferta">
+            <div class="col-texto">
+              <div class="balao-roxo">
+                <span class="tag-oferta">Oferta do Mês</span>
+                <h2 class="nome-produto">Queijo Trança</h2>
+              </div>
+            </div>
+            <div class="col-imagem">
+              <div class="container-foto">
+                <img src="promoao/queijo trança1000.png" alt="Produto Queijo Trança">
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </search>
+
+
+
+
+  <!-- ========= MAPA (CONTAINER ENTREGA)============= -->
+
+  <section class="mapa">
+    <div class="mapa-container">
+
+      <img src="./image/mapa1000.png" alt="Mapa de Uberlândia">
+
+      <div class="conteudo-entrega">
+        <h2 class="titulo-destaque">Entregamos!</h2>
+        <h3>Minas Gerais</h3>
+        <p>Sua região Uberlândia.</p>
+        <p>Frete grátis para pedidos acima de R$ 50,00</p>
+
+        <h3>Detalhes da Entrega</h3>
+        <p>Entregas de segunda a sábado com frete de R$ 9,90.</p>
+
+        <h4>Dúvidas sobre a entrega? Nossa equipe garante a qualidade.</h4>
+      </div>
+
+    </div>
+  </section>
+
+
+  </section>
+
+  <!-- ========= Footer Rodapé ============= -->
+
+  <footer>
+    <div class="footer-container">
+
+      <div class="footer-box">
+        <h3>Sabor da Terra</h3>
+        <p>Produtos naturais e frescos.</p>
+      </div>
+
+      <div class="footer-box">
+        <h3>Contato</h3>
+        <p>Uberlândia - MG</p>
+        <p>📞 (34) 99999-9999</p>
+        <p>📧 contato@sabordaterra.com</p>
+      </div>
+
+      <div class="footer-box">
+        <h3>Redes Sociais</h3>
+        <div class="redes">
+          <a href="#">Instagram</a>
+          <a href="#">WhatsApp</a>
+          <a href="#">Facebook</a>
+        </div>
+      </div>
+
+      <div class="footer-box">
+        <h3>Institucional</h3>
+        <a href="https://www.consumidor.gov.br/pages/conteudo/publico/102" target="_blank" class="link-politica">
+          Políticas de Trocas, Devoluções, Entregas e Reembolso
+        </a>
+      </div>
+
+
+      <div class="footer-bottom">
+        <p>© 2026 Sabor da Terra - Desenvolvido por WebVision Solutions</p>
+        <p>CNPJ: 17.079.189/0001-52</p>
+      </div>
+
+
+
+  </footer>
+
+  <a href="sabor da terra2.html">Ir para a Vitrine de Produtos</a>
+
+  <script src="sabordaterra.js"></script>
+
+
+
+
+
+</body>
+
+</html>

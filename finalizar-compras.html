@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor da Terra - Vitrine</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="barra-superior-verde">
+        <div class="logo">
+            <img src="logo.png" alt="Sabor da Terra">
+        </div>
+        
+        <nav class="menu-navegacao">
+            <button class="btn-menu" id="dropdownBtn">Categorias</button>
+            <div id="menuCategorias" class="categorias">
+                <a href="#" data-category="Frutas">Frutas</a>
+                <a href="#" data-category="Geleias">Geleias</a>
+                <a href="#" data-category="Orgânicos">Orgânicos</a>
+                <a href="#">Ver Todos os Produtos</a>
+            </div>
+            <button class="btn-menu" onclick="abrirCarrinho()">🛒 Meu Carrinho</button>
+        </nav>
+    </header>
+
+    <main class="conteudo-principal">
+        <h2>Nossos Produtos</h2>
+        <div id="containerProdutosVitrine" class="vitrine-produtos">
+            </div>
+    </main>
+
+    <div id="carrinhoLateral" class="carrinho-lateral" style="display: none;">
+        <div class="carrinho-conteudo">
+            <h3>Seu Carrinho</h3>
+            <button id="btnVoltarProdutos" class="btn-fechar" onclick="fecharCarrinho()">Fechar [X]</button>
+            
+            <div id="containerItensCarrinho"></div>
+            
+            <div class="carrinho-total">
+                <p>Total do Pedido: <span id="valorTotalPedido">R$ 0,00</span></p>
+            </div>
+            
+            <button class="btn-finalizar" onclick="window.location.href='finalizar-compras.html'">
+                Avançar para o Checkout
+            </button>
+        </div>
+    </div>
+
+    <script src="sabordaterra.js"></script>
+</body>
+</html>
